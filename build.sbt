@@ -8,6 +8,9 @@ githubRepository := "axion"
 publish / skip := true
 versionScheme := Some("early-semver")
 
+val munitV = "1.3.6"
+val munitCatsEffectV = "2.2.1"
+
 val catsEffectV = "3.7.1"
 
 version := "0.1.0-SNAPSHOT"
@@ -32,8 +35,8 @@ lazy val ownership = projectMatrix
     commonSettings,
     publish / skip := false,
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6" % Test,
-      "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test
+      "org.scalameta" %% "munit" % munitV % Test,
+      "org.typelevel" %% "munit-cats-effect" % munitCatsEffectV % Test
     ),
     Test / parallelExecution := false
   )
